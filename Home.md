@@ -15,5 +15,12 @@ Principali temi su questo wiki:
 [Scrivere dal cellulare](https://github.com/seitokimyo/seitokimyo.github.io/wiki/Scrivere-dal-cellulare)
 ***
 
+|allineato al centro|allineato a destra|allineato a sinistra| 
+|:---:|---:|:---| 
+|32|6|8|
+|17|16|6|
+|15|20|16|
+|12|12|12| 
+***
 ## Il video del giorno
 [![Watch the video](https://img.youtube.com/vi/h_DhvtOYeaQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=h_DhvtOYeaQ)
