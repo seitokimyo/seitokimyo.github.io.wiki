@@ -6,4 +6,7 @@ Principali temi su questo wiki:
 - finanza personale
 - notion
 - link preferiti
+- libri
 
+===
+Video del giorno
