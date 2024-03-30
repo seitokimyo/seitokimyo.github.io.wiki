@@ -22,7 +22,7 @@ Principali temi su questo wiki:
 |15|20|16|
 |12|12|12| 
 ***
-##Usare il wiki come second brain
+## Usare il wiki come second brain
 Uno dei motivi per utilizzare il wiki può essere quello di organizzare il second brain.
 ***
 ## Usare il wiki come taccuino
