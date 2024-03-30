@@ -14,7 +14,7 @@ Principali temi su questo wiki:
 ## indice
 [Scrivere dal cellulare](https://github.com/seitokimyo/seitokimyo.github.io/wiki/Scrivere-dal-cellulare)
 ***
-
+## Tabella
 |allineato al centro|allineato a destra|allineato a sinistra| 
 |:---:|---:|:---| 
 |32|6|8|
