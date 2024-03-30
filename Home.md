@@ -2,10 +2,9 @@ Welcome to the seitokimyo.github.io wiki!
 
 Principali temi su questo wiki:
 
-- [vintage computer]
+- vintage computer
 - finanza personale
 - notion
-- link preferiti
 - libri
 - musica
 - intelligenza artificiale
