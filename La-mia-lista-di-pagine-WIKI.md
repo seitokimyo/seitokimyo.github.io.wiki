@@ -11,3 +11,4 @@ https://it.wikipedia.org/wiki/Tuvalu
 https://it.m.wikipedia.org/wiki/Marcello_Marchesi
 https://it.m.wikipedia.org/wiki/Intelligenza_ecologica
 https://it.wikipedia.org/wiki/Fl%C3%A2neur
+https://it.m.wikipedia.org/wiki/Commonplace_book
